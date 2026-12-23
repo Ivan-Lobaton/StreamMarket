@@ -1,148 +1,124 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="./styles/index.css">
-    <link rel="shortcut icon" href="./imgs/favicon/favicon3.png" type="image/x-icon">
+    <meta name="description" content="Stream Market: proyecto personal de demostración sobre servicios de streaming.">
     <title>Stream Market | Inicio</title>
+    <link rel="shortcut icon" href="./imgs/favicon/favicon3.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Manrope:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./styles/index.css">
 </head>
-
-<body>
-    <!-- Navbar -->
+<body data-bs-theme="dark">
     <nav class="navbar navbar-expand-lg fixed-top">
         <div class="container">
-            <a class="navbar-brand me-auto">
-                <img src="./imgs/favicon/favicon3.png" alt="Logo" class="navbar-logo">
+            <a class="navbar-brand me-auto" href="#inicio">
+                <img src="./imgs/favicon/favicon3.png" alt="" width="40" height="40"> Stream Market
             </a>
-            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
-                aria-labelledby="offcanvasNavbarLabel">
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="menu" aria-labelledby="menuTitulo">
                 <div class="offcanvas-header">
-                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
-                        <img src="./imgs/favicon/favicon2.png" alt="Logo" class="offcanvas-logo">
-                    </h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    <h2 class="offcanvas-title h5" id="menuTitulo">Menú</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
                 </div>
                 <div class="offcanvas-body">
-                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link mx-lg-2" href="#">Nosotros</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link mx-lg-2" href="#">Servicios</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link mx-lg-2" href="#">Ayuda</a>
-                        </li>
+                    <ul class="navbar-nav ms-auto me-lg-4 gap-lg-3">
+                        <li><a class="nav-link" href="#inicio">Inicio</a></li>
+                        <li><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                        <li><a class="nav-link" href="#servicios">Servicios</a></li>
+                        <li><a class="nav-link" href="#ayuda">Ayuda</a></li>
                     </ul>
                 </div>
             </div>
-            <a href="https://web.whatsapp.com/" class="login-button" target="_blank">¡Contáctanos!</a>
-            <button class="navbar-toggler pe-0" type="button" data-bs-toggle="offcanvas"
-                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+            <a class="btn-sm-pill d-none d-sm-inline-block js-whatsapp" href="#contacto" target="_blank" rel="noopener">Contáctanos</a>
+            <button class="navbar-toggler ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu" aria-label="Abrir menú">
+                <i class="bi bi-list"></i>
             </button>
         </div>
     </nav>
 
-    <!-- Título y Descripción -->
-    <section class="hero-section">
-        <div class="container d-flex align-items-center justify-content-center fs-1 text-white flex-column">
-            <h1>¡Bienvenidos a Stream Market!</h1>
-            <h3>Sumérgete en el universo del entretenimiento digital</h3>
-        </div>
-    </section>
-
-    <!-- Características -->
-    <section class="features-section">
-        <div class="container">
-            <h2 class="section-title">Características principales</h2>
-            <div class="row">
-                <div class="col-md-4 feature">
-                    <i class="bi bi-tv"></i>
-                    <h3>Alta Calidad</h3>
-                    <p>Disfruta de streaming en alta definición.</p>
-                </div>
-                <div class="col-md-4 feature">
-                    <i class="bi bi-clock"></i>
-                    <h3>Acceso 24/7</h3>
-                    <p>Accede a tu contenido favorito en cualquier momento.</p>
-                </div>
-                <div class="col-md-4 feature">
-                    <i class="bi bi-shield-lock"></i>
-                    <h3>Seguridad</h3>
-                    <p>Protege tus datos con nuestra seguridad avanzada.</p>
+    <main>
+        <header class="hero" id="inicio">
+            <div class="container">
+                <h1>Todo tu entretenimiento, en un solo lugar</h1>
+                <p>Bienvenido a Stream Market. Películas, series, deportes y música para disfrutar cuando quieras.</p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a class="btn-main js-whatsapp" href="#contacto" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Cotizar por WhatsApp</a>
+                    <a class="btn-ghost" href="#servicios">Ver servicios</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </header>
 
-    <!-- Redes sociales -->
-    <div class="content-container">
-        <h1 class="main-title">¡Síguenos en nuestras redes sociales!</h1>
-        <p class="description">No te pierdas las últimas noticias y promociones.</p>
-        <div class="social-buttons">
-            <a href="https://www.facebook.com" class="social-button facebook" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-facebook"></i>
-            </a>
-            <a href="https://www.instagram.com" class="social-button instagram" target="_blank"
-                rel="noopener noreferrer">
-                <i class="bi bi-instagram"></i>
-            </a>
-            <a href="https://www.tiktok.com" class="social-button tiktok" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-tiktok"></i>
-            </a>
+        <!-- Cinta animada: la segunda lista repite la primera para que el ciclo no se corte -->
+        <div class="cinta">
+            <div class="cinta-track">
+                <ul><li>Películas</li><li>Series</li><li>Deportes</li><li>Música</li><li>Anime</li><li>Infantil</li></ul>
+                <ul aria-hidden="true"><li>Películas</li><li>Series</li><li>Deportes</li><li>Música</li><li>Anime</li><li>Infantil</li></ul>
+            </div>
         </div>
-    </div>
 
-    <!-- Contacto WhatsApp -->
-    <div class="content-container">
-        <h1 class="main-title">¡Contáctanos!</h1>
-        <p class="description">¿Tienes alguna duda o quieres cotizar algún servicio Streaming? Contáctanos en nuestro
-            chat de WhatsApp.</p>
-        <div class="contact-button">
-            <a href="https://web.whatsapp.com/" class="whatsapp-button" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-whatsapp"></i> WhatsApp
-            </a>
-        </div>
-    </div>
+        <section class="bloque" id="servicios">
+            <div class="container">
+                <h2 class="reveal">Lo que ofrecemos</h2>
+                <div class="row g-4">
+                    <article class="col-md-4 reveal">
+                        <div class="feature"><i class="bi bi-tv"></i><h3>Alta calidad</h3><p>Disfruta de streaming en alta definición.</p></div>
+                    </article>
+                    <article class="col-md-4 reveal">
+                        <div class="feature"><i class="bi bi-clock"></i><h3>Acceso 24/7</h3><p>Tu contenido favorito en cualquier momento.</p></div>
+                    </article>
+                    <article class="col-md-4 reveal">
+                        <div class="feature"><i class="bi bi-shield-lock"></i><h3>Seguridad</h3><p>Cuidamos tus datos y el acceso a tu cuenta.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-    <!-- Footer -->
+        <section class="bloque" id="nosotros">
+            <div class="container row mx-auto g-4">
+                <div class="col-lg-5 reveal"><h2>Sobre nosotros</h2></div>
+                <div class="col-lg-7 reveal">
+                    <p class="lead">Nos dedicamos a ofrecer servicios de streaming de alta calidad.</p>
+                    <p class="suave">Estamos en Colombia y próximamente estaremos disponibles en más países.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloque" id="ayuda">
+            <div class="container estrecho">
+                <h2 class="reveal">Preguntas frecuentes</h2>
+                <details class="reveal"><summary>¿Cómo cotizo un servicio?</summary><p>Escríbenos por WhatsApp y cuéntanos qué te interesa.</p></details>
+                <details class="reveal"><summary>¿Cuándo hay soporte?</summary><p>Estamos disponibles 24/7 para cualquier consulta o eventualidad con tus cuentas.</p></details>
+                <details class="reveal"><summary>¿Hay garantía?</summary><p>Ofrecemos garantía de satisfacción en todos nuestros servicios.</p></details>
+            </div>
+        </section>
+
+        <section class="bloque" id="contacto">
+            <div class="container">
+                <div class="cta reveal">
+                    <h2>¿Tienes alguna duda?</h2>
+                    <p>Cotiza tu servicio de streaming en nuestro chat.</p>
+                    <a class="btn-main js-whatsapp" href="#contacto" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Escribir por WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
-        <div class="group1">
-            <div class="box">
-                <figure>
-                    <a>
-                        <img src="./imgs/favicon/favicon3.png" alt="Logo">
-                    </a>
-                </figure>
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <small>© <span id="anio">2026</span> Stream Market. Proyecto personal de demostración.</small>
+            <div class="redes">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
             </div>
-            <div class="box">
-                <h2>Sobre Nosotros</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam, ab.</p>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam, ab.</p>
-            </div>
-            <div class="box">
-                <h2>T&C</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, deleniti?</p>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, deleniti?</p>
-            </div>
-        </div>
-        <div class="group2">
-            <small>&copy; 2024 <b>Stream Market</b> - Todos los derechos reservados.</small>
         </div>
     </footer>
 
-    <script type="text/javascript" src="./scripts/index.js"></script>
-
-    <script src="./bootstrap/js/bootstrap.min.js"></script>
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.8.1/font/bootstrap-icons.min.css">
+    <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="./scripts/index.js"></script>
 </body>
-
 </html>
