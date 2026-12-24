@@ -32,3 +32,16 @@ const menu = document.getElementById('menu');
 menu.querySelectorAll('.nav-link').forEach((enlace) => {
     enlace.addEventListener('click', () => bootstrap.Offcanvas.getInstance(menu)?.hide());
 });
+
+// Barra de progreso de lectura: se crea sola en cada página que cargue este archivo
+const progreso = document.createElement('div');
+progreso.className = 'progreso';
+progreso.setAttribute('aria-hidden', 'true');
+document.body.prepend(progreso);
+const actualizarProgreso = () => {
+    const total = document.documentElement.scrollHeight - window.innerHeight;
+    progreso.style.transform = `scaleX(${total > 0 ? Math.min(window.scrollY / total, 1) : 0})`;
+};
+window.addEventListener('scroll', actualizarProgreso, { passive: true });
+window.addEventListener('resize', actualizarProgreso);
+actualizarProgreso();
