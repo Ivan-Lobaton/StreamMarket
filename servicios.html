@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stream Market: proyecto personal de demostración sobre servicios de streaming.">
+    <title>Stream Market | Servicios</title>
+    <link rel="shortcut icon" href="./imgs/favicon/favicon3.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Manrope:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <link rel="stylesheet" href="./styles/servicios.css">
+</head>
+
+<body data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand me-auto" href="index.html#inicio">
+                <img src="./imgs/favicon/favicon3.png" alt="" width="40" height="40"> Stream Market
+            </a>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="menu" aria-labelledby="menuTitulo">
+                <div class="offcanvas-header">
+                    <h2 class="offcanvas-title h5" id="menuTitulo">Menú</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav ms-auto me-lg-4 gap-lg-3">
+                        <li><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                        <li><a class="nav-link active" aria-current="page" href="servicios.html">Servicios</a></li>
+                        <li><a class="nav-link" href="index.html#ayuda">Ayuda</a></li>
+                    </ul>
+                </div>
+            </div>
+            <a class="btn-sm-pill d-none d-sm-inline-block js-whatsapp" href="#contacto" target="_blank"
+                rel="noopener">Contáctanos</a>
+            <button class="navbar-toggler ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu"
+                aria-controls="menu" aria-label="Abrir menú">
+                <i class="bi bi-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <header class="intro">
+            <div class="container">
+                <h1>Servicios disponibles</h1>
+                <p class="saludo">Nuestro catálogo de entretenimiento</p>
+            </div>
+        </header>
+
+        <section class="container presentacion reveal">
+            <p class="destacado">¡Todo tu entretenimiento favorito en un solo lugar!</p>
+            <div class="texto">
+                <p class="lead">En Stream Market encontrarás diferentes alternativas de entretenimiento digital para
+                    disfrutar de tus películas, series, documentales, anime y mucho más.</p>
+                <p class="suave">Contamos con una selección de plataformas de streaming reconocidas para que puedas
+                    encontrar el contenido que más te gusta.</p>
+                <p class="suave">Explora nuestro catálogo, conoce los servicios disponibles y contáctanos para adquirir
+                    el plan que mejor se adapte a tus preferencias.</p>
+            </div>
+        </section>
+
+        <section class="bloque" id="plataformas">
+            <div class="container">
+                <h2 class="reveal">Nuestras plataformas</h2>
+                <div class="row g-4">
+                    <article class="col-sm-6 col-lg-4 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-film" aria-hidden="true"></i></span>
+                            <h3>Netflix</h3>
+                            <p>Disfruta de un amplio catálogo de películas, series, documentales y producciones
+                                originales para todos los gustos.</p>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-4 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-play-btn"
+                                    aria-hidden="true"></i></span>
+                            <h3>Amazon Prime Video</h3>
+                            <p>Descubre películas, series, producciones originales y una gran variedad de contenido para
+                                disfrutar cuando quieras.</p>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-4 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-camera-reels"
+                                    aria-hidden="true"></i></span>
+                            <h3>HBO Max</h3>
+                            <p>Accede a grandes producciones, series reconocidas, películas y contenido de
+                                entretenimiento de diferentes géneros.</p>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-4 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-stars" aria-hidden="true"></i></span>
+                            <h3>Disney+</h3>
+                            <p>Encuentra películas, series y producciones de Disney, Pixar, Marvel, Star Wars y mucho
+                                más.</p>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-4 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-tv" aria-hidden="true"></i></span>
+                            <h3>Paramount+</h3>
+                            <p>Explora películas, series, producciones originales y contenido de entretenimiento para
+                                toda la familia.</p>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-4 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-lightning"
+                                    aria-hidden="true"></i></span>
+                            <h3>Crunchyroll</h3>
+                            <p>Sumérgete en el mundo del anime y disfruta de una amplia selección de series, películas y
+                                contenido japonés.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <div class="container">
+                <div class="pronto reveal">
+                    <span class="etiqueta">Próximamente</span>
+                    <h2>¡Esto apenas comienza!</h2>
+                    <p class="lead">Más entretenimiento está por llegar.</p>
+                    <p>Estamos trabajando para ampliar nuestro catálogo e incorporar nuevas plataformas y servicios de
+                        entretenimiento digital.</p>
+                    <p><strong>¡Mantente atento a nuestras próximas novedades!</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloque" id="pagos">
+            <div class="container">
+                <h2 class="reveal">Métodos de pago disponibles</h2>
+                <div class="texto reveal">
+                    <p class="destacado">¡Paga de forma fácil, rápida y segura!</p>
+                    <p class="suave">En Stream Market buscamos que tu experiencia de compra sea sencilla desde el primer
+                        momento. Por eso, ponemos a tu disposición diferentes alternativas de pago para que puedas
+                        elegir la que mejor se adapte a tus necesidades.</p>
+                    <p class="suave">Actualmente contamos con los siguientes medios de pago:</p>
+                </div>
+                <div class="row g-4">
+                    <article class="col-sm-6 col-lg-3 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-credit-card"
+                                    aria-hidden="true"></i></span>
+                            <h3>Tarjetas de crédito y débito</h3>
+                            <p>Realiza tus pagos utilizando tarjetas de crédito o débito compatibles con nuestros medios
+                                de procesamiento.</p>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-3 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-phone" aria-hidden="true"></i></span>
+                            <h3>Nequi</h3>
+                            <p>Paga fácilmente desde tu cuenta Nequi mediante los canales de pago habilitados.</p>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-3 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-bank" aria-hidden="true"></i></span>
+                            <h3>PSE</h3>
+                            <p>Realiza transferencias desde tu entidad bancaria utilizando el servicio de Pagos Seguros
+                                en Línea.</p>
+                        </div>
+                    </article>
+                    <article class="col-sm-6 col-lg-3 reveal">
+                        <div class="feature"><span class="icono"><i class="bi bi-wallet2" aria-hidden="true"></i></span>
+                            <h3>PayPal</h3>
+                            <p>Disfruta de una alternativa de pago digital para realizar tus compras de manera práctica.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <small class="suave d-block mt-3">Los medios de pago estarán sujetos a disponibilidad y habilitación de
+                    sus respectivas pasarelas o canales de procesamiento.</small>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <div class="container">
+                <h2 class="reveal">¿Cómo adquirir nuestros servicios?</h2>
+                <p class="suave reveal">¡Adquirir tu servicio favorito es muy sencillo!</p>
+                <ol class="pasos">
+                    <li class="reveal"><span>1</span>
+                        <h3>Elige tu plataforma</h3>
+                        <p>Explora nuestro catálogo y selecciona la plataforma de streaming que deseas adquirir.</p>
+                    </li>
+                    <li class="reveal"><span>2</span>
+                        <h3>Contáctanos</h3>
+                        <p>Comunícate con nosotros a través de WhatsApp para consultar los planes disponibles, precios y
+                            condiciones del servicio.</p>
+                    </li>
+                    <li class="reveal"><span>3</span>
+                        <h3>Selecciona tu medio de pago</h3>
+                        <p>Elige entre las alternativas de pago disponibles y sigue las instrucciones proporcionadas
+                            para completar tu compra.</p>
+                    </li>
+                    <li class="reveal"><span>4</span>
+                        <h3>¡Disfruta de tu entretenimiento!</h3>
+                        <p>Una vez confirmado tu pedido, recibirás la información correspondiente y podrás comenzar a
+                            disfrutar de tu servicio.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <div class="container">
+                <div class="cta reveal">
+                    <h2>¡Encuentra tu próximo entretenimiento!</h2>
+                    <p>Explora nuestras plataformas, elige tu servicio favorito y prepárate para disfrutar de horas de
+                        entretenimiento.</p>
+                    <p><strong>¡Estamos aquí para ayudarte!</strong><br>¿Tienes alguna pregunta? Contáctanos por
+                        WhatsApp y te atenderemos lo antes posible.</p>
+                    <a class="btn-main js-whatsapp" href="#" target="_blank" rel="noopener"><i
+                            class="bi bi-whatsapp"></i> Escribir por WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <small>© <span id="anio">2026</span> Stream Market. Todos los derechos reservados.</small>
+            <div class="redes">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i
+                        class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i
+                        class="bi bi-instagram"></i></a>
+                <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i
+                        class="bi bi-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="./scripts/index.js"></script>
+    <script src="./scripts/servicios.js"></script>
+</body>
+
+</html>

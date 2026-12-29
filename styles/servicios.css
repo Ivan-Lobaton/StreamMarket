@@ -1,0 +1,203 @@
+/* Estilos propios de "Servicios" (la base común está en index.css) */
+.intro {
+    position: relative;
+    isolation: isolate;
+    padding: 10rem 0 3rem;
+}
+
+.intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(circle at 20% 30%, rgba(61, 219, 232, .22), transparent 45%), radial-gradient(circle at 80% 40%, rgba(255, 146, 40, .2), transparent 45%);
+    -webkit-mask-image: linear-gradient(#000 55%, transparent);
+    mask-image: linear-gradient(#000 55%, transparent);
+}
+
+.intro h1 {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    animation: entrar .9s both;
+}
+
+.saludo {
+    font-size: 1.25rem;
+    color: var(--suave);
+    animation: entrar .9s .15s both;
+}
+
+.presentacion {
+    padding-top: 2.5rem;
+}
+
+.texto {
+    max-width: 70ch;
+    margin-bottom: 2rem;
+}
+
+.destacado {
+    font: 700 1.5rem var(--titulo);
+    color: var(--cian);
+}
+
+/* Tarjetas */
+.feature {
+    position: relative;
+    overflow: hidden;
+}
+
+.feature::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(260px circle at var(--x, 50%) var(--y, 0), rgba(61, 219, 232, .14), transparent 70%);
+    opacity: 0;
+    transition: opacity .3s;
+}
+
+.feature:hover::after {
+    opacity: 1;
+}
+
+.icono {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 1.25rem;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, .06);
+    animation: flotar 4s ease-in-out infinite;
+}
+
+.icono i {
+    margin: 0;
+}
+
+.icono img {
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+}
+
+.col-sm-6:nth-child(3n+2) .icono {
+    animation-delay: -1.3s;
+}
+
+.col-sm-6:nth-child(3n+2) .icono i {
+    color: var(--rosa);
+}
+
+.col-sm-6:nth-child(3n) .icono {
+    animation-delay: -2.6s;
+}
+
+.col-sm-6:nth-child(3n) .icono i {
+    color: var(--naranja);
+}
+
+.col-sm-6:nth-child(even) {
+    transition-delay: .12s;
+}
+
+/* Próximamente */
+.pronto {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    border-radius: 28px;
+    border: 1px dashed rgba(255, 255, 255, .25);
+}
+
+.pronto p {
+    color: var(--suave);
+}
+
+.etiqueta {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: .35rem 1rem;
+    border-radius: 50px;
+    border: 1px solid var(--naranja);
+    color: var(--naranja);
+    font-weight: 700;
+    animation: pulso 2s infinite;
+}
+
+/* Pasos */
+.pasos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pasos li {
+    border-top: 1px solid var(--borde);
+    padding-top: 1.5rem;
+    position: relative;
+}
+
+.pasos li::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--cian), var(--rosa));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 1s .4s;
+}
+
+.pasos li.visible::before {
+    transform: scaleX(1);
+}
+
+.pasos span {
+    font: 700 2.5rem var(--titulo);
+    color: var(--cian);
+}
+
+.pasos h3 {
+    font-size: 1.2rem;
+}
+
+.pasos p {
+    color: var(--suave);
+}
+
+@keyframes flotar {
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+@keyframes pulso {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 146, 40, .5);
+    }
+
+    100% {
+        box-shadow: 0 0 0 14px rgba(255, 146, 40, 0);
+    }
+}
+
+@media (max-width: 991.98px) {
+    .pasos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 575.98px) {
+    .intro {
+        padding: 8rem 0 2rem;
+    }
+
+    .pasos {
+        grid-template-columns: 1fr;
+    }
+}
