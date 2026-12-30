@@ -1,0 +1,102 @@
+/* Estilos propios de "Ayuda" (la base común está en index.css) */
+.intro {
+    position: relative;
+    isolation: isolate;
+    padding: 10rem 0 3rem;
+}
+
+.intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(circle at 25% 30%, rgba(232, 44, 99, .22), transparent 45%), radial-gradient(circle at 75% 40%, rgba(61, 219, 232, .22), transparent 45%);
+    -webkit-mask-image: linear-gradient(#000 55%, transparent);
+    mask-image: linear-gradient(#000 55%, transparent);
+}
+
+.intro h1 {
+    font-size: clamp(2.4rem, 7vw, 4.5rem);
+    max-width: 14ch;
+    animation: entrar .9s both;
+}
+
+.saludo {
+    font-size: 1.25rem;
+    color: var(--suave);
+    animation: entrar .9s .15s both;
+}
+
+.presentacion {
+    padding-top: 2.5rem;
+    max-width: 820px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.destacado {
+    font: 700 1.4rem var(--titulo);
+    color: var(--cian);
+}
+
+/* Accesos por tema */
+.temas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin: 2rem 0 1rem;
+}
+
+.temas a {
+    padding: .5rem 1rem;
+    border-radius: 50px;
+    border: 1px solid var(--borde);
+    color: var(--texto);
+    text-decoration: none;
+    font-size: .9rem;
+    transition: transform .25s, border-color .25s;
+}
+
+.temas a:hover {
+    border-color: var(--cian);
+    transform: translateY(-3px);
+}
+
+/* Preguntas */
+.grupo {
+    padding-top: 2.5rem;
+}
+
+.grupo h3 {
+    font-size: 1.4rem;
+    color: var(--naranja);
+}
+
+summary {
+    gap: 1rem;
+    transition: color .25s;
+}
+
+summary:hover,
+details[open] summary {
+    color: var(--cian);
+}
+
+details>div {
+    padding-bottom: .75rem;
+    color: var(--suave);
+}
+
+details[open]>div {
+    animation: entrar .4s both;
+}
+
+.feature h3 {
+    font-size: 1.2rem;
+}
+
+@media (max-width: 575.98px) {
+    .intro {
+        padding: 8rem 0 2rem;
+    }
+}
